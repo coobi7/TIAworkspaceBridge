@@ -1,0 +1,14 @@
+{
+  "version": "1.6.17",
+  "releaseDate": "2026-12-24",
+  "title": "TIA Workspace Bridge v1.6.17",
+  "changelog": [
+    "西门子博途代码级工业网桥正式发布更新",
+    "优化性能与多版本兼容性，提升 PLC 符号与块同步效率"
+  ],
+  "downloadUrl": "https://gitee.com/coobi7/TIAworkspaceBridge/releases/download/v1.6.17/TIAworkspaceBridge.exe",
+  "sha256": "DDCEFDD3AEFC3EDD99292356315E1ACE6A23C008DC442795E539157747E41022",
+  "signature": "Xk2uXbPkk2vgW77vHM55z8cxG0rk3n+JB0UEVZRXBQT3zG4hTu/ODYR/T2GjFCzjeNYHPqMG/4s3TYg79EoRkrI/cFJIL2ejLy8DUEI4l6TvY+x8zmJQLjyjwGCP4YJooXiHQqcQmMCJhEjBHrASCLaJ/GFg4HSfWdMpWk16LeZ9Hly1CC6VX3FrZaOMzJXpj2VlD8Olk/WaQkiL2C9RQAee8Ge6cKbXL2El9Ikk9aH1+0IXsWCVs6U4++NoCwxT9pnk0WZKe7/56lsit94NcpYFYlI6bZeHYx70RAjO/ewJ7FeX6M33pHxMaFexqlG2Q3O4ooM9ehFYjG6IYEmp4A==",
+  "fileSize": 10972672,
+  "mandatory": false
+}
