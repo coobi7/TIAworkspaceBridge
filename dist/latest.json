@@ -1,0 +1,16 @@
+{
+  "version": "1.6.23",
+  "releaseDate": "2026-12-31",
+  "title": "TIA Workspace Bridge v1.6.23",
+  "changelog": [
+    "修复博途 V20 已连接工程，但拉取时提示无法加载 Siemens.Engineering.Step7 21.0.0.0 的问题（#5）。使用 V20 无需额外安装 V21。",
+    "修复 V20 在单对象拉取、查看块列表和回写时可能误加载 V21 组件的问题。",
+    "修复按名称拉取变量表时，名称中包含 Tags 可能导致查找失败的问题。",
+    "升级后请完全退出旧版 TWB，启动新版并重新连接工程，再执行拉取。使用便携版时，请将 ZIP 完整解压到新目录。"
+  ],
+  "downloadUrl": "https://gitee.com/coobi7/TIAworkspaceBridge/releases/download/v1.6.23/TIAworkspaceBridge.exe",
+  "sha256": "CBBD28E9AC18E7FC622FDDC76B78490AEAA872E035F479DCF46740CEA2916295",
+  "signature": "cUjP1DuF57ul9sCi3gDa06TTsso5A0YYI1CjjD/oldIU6NEV36sOZJCt7uhz5DnDJeE1ByLsmDJU28CrVLLLLihk3jAxrL2c3/+RIJXEPxx2PX0fwkWmokfC/I9xUOnrohOh0CfNMgeAyLnYe96BW+o8dTQSnNYdhPqp7+fqV/vCsbFrgiQCg8J/WiNbsREeaSiFuuHiwD9DS7A8BaY8olp3cmdWrZ+h3SQTlSE9G71uBf4uJBb8Fscn441IEJBobiMPGRYCp+TnCoMpKWD0nSFmY0mgQvrmFfcwAaRePLI+vxyL4+969w2FwKRVIr9wLGfYOukE+JtdU7v83XravQ==",
+  "fileSize": 9086464,
+  "mandatory": false
+}
